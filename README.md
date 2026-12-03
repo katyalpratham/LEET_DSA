@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/katyalpratham/LEET_DSA/tree/master/0112-path-sum) |
 | [0145-binary-tree-postorder-traversal](https://github.com/katyalpratham/LEET_DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/katyalpratham/LEET_DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyalpratham/LEET_DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/katyalpratham/LEET_DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/katyalpratham/LEET_DSA/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/katyalpratham/LEET_DSA/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/katyalpratham/LEET_DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyalpratham/LEET_DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/katyalpratham/LEET_DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Math
 |  |
@@ -331,4 +333,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/katyalpratham/LEET_DSA/tree/master/1202-smallest-string-with-swaps) |
+## Graph Theory
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyalpratham/LEET_DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyalpratham/LEET_DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/katyalpratham/LEET_DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
