@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/katyalpratham/LEET_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/katyalpratham/LEET_DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/katyalpratham/LEET_DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3884-first-matching-character-from-both-ends](https://github.com/katyalpratham/LEET_DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/katyalpratham/LEET_DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/katyalpratham/LEET_DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/katyalpratham/LEET_DSA/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/katyalpratham/LEET_DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/katyalpratham/LEET_DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bracket Sequences
 |  |
 | ------- |
